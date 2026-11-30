@@ -37,8 +37,8 @@
   "license": "MIT",
   "packageManager": "pnpm@11.28.11",
   "devDependencies": {
-    "@frsource/eslint-config": "1.86.6",
-    "@frsource/prettier-config": "1.48.3",
+    "@frsource/eslint-config": "1.86.7",
+    "@frsource/prettier-config": "1.48.4",
     "@frsource/semantic-release-config": "1.117.11",
     "@vitest/coverage-v8": "^4.0.0",
     "@vitest/ui": "4.1.12",
