@@ -1,3 +1,5 @@
+## [1.1.4](https://github.com/FRSOURCE/base64/compare/v1.1.3...v1.1.4) (2026-11-30)
+
 ## [1.1.3](https://github.com/FRSOURCE/base64/compare/v1.1.2...v1.1.3) (2026-11-23)
 
 ## [1.1.2](https://github.com/FRSOURCE/base64/compare/v1.1.1...v1.1.2) (2026-11-23)
