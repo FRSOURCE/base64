@@ -39,7 +39,7 @@
   "devDependencies": {
     "@frsource/eslint-config": "1.86.8",
     "@frsource/prettier-config": "1.48.4",
-    "@frsource/semantic-release-config": "1.117.11",
+    "@frsource/semantic-release-config": "1.117.13",
     "@vitest/coverage-v8": "^4.0.0",
     "@vitest/ui": "4.1.12",
     "del-cli": "7.0.0",
